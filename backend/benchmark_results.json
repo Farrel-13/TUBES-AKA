@@ -1,0 +1,26 @@
+{
+  "engine": "C++17 (g++ -O2, std::chrono::high_resolution_clock)",
+  "dataset_file": "FC26_20250921.csv",
+  "total_players_loaded": 18405,
+  "benchmarks": [
+    {"n": 1, "basic_ops": 1, "factorial_display": "1", "digits": 1, "iter_us": 0.00194, "rec_us": 0.00141, "ratio": 0.728, "trials": 20000},
+    {"n": 2, "basic_ops": 2, "factorial_display": "2", "digits": 1, "iter_us": 0.00106, "rec_us": 0.00316, "ratio": 2.994, "trials": 20000},
+    {"n": 3, "basic_ops": 3, "factorial_display": "6", "digits": 1, "iter_us": 0.00189, "rec_us": 0.00474, "ratio": 2.511, "trials": 20000},
+    {"n": 5, "basic_ops": 5, "factorial_display": "120", "digits": 3, "iter_us": 0.00316, "rec_us": 0.00763, "ratio": 2.411, "trials": 20000},
+    {"n": 8, "basic_ops": 8, "factorial_display": "40320", "digits": 5, "iter_us": 0.00639, "rec_us": 0.01016, "ratio": 1.590, "trials": 20000},
+    {"n": 10, "basic_ops": 10, "factorial_display": "3628800", "digits": 7, "iter_us": 0.00885, "rec_us": 0.01524, "ratio": 1.722, "trials": 20000},
+    {"n": 11, "basic_ops": 11, "factorial_display": "39916800", "digits": 8, "iter_us": 0.01081, "rec_us": 0.01686, "ratio": 1.560, "trials": 20000},
+    {"n": 15, "basic_ops": 15, "factorial_display": "1307674368000", "digits": 13, "iter_us": 0.01685, "rec_us": 0.03055, "ratio": 1.813, "trials": 20000},
+    {"n": 20, "basic_ops": 20, "factorial_display": "2432902008176640000", "digits": 19, "iter_us": 0.02682, "rec_us": 0.04207, "ratio": 1.568, "trials": 20000},
+    {"n": 50, "basic_ops": 50, "factorial_display": "3.0414 x 10^64", "digits": 65, "iter_us": 0.10508, "rec_us": 0.18007, "ratio": 1.714, "trials": 20000},
+    {"n": 100, "basic_ops": 100, "factorial_display": "9.3326 x 10^157", "digits": 158, "iter_us": 0.26418, "rec_us": 0.36216, "ratio": 1.371, "trials": 5000},
+    {"n": 250, "basic_ops": 250, "factorial_display": "3.2329 x 10^492", "digits": 493, "iter_us": 0.74644, "rec_us": 0.96258, "ratio": 1.290, "trials": 5000},
+    {"n": 500, "basic_ops": 500, "factorial_display": "1.2201 x 10^1134", "digits": 1135, "iter_us": 1.76132, "rec_us": 2.11348, "ratio": 1.200, "trials": 5000},
+    {"n": 1000, "basic_ops": 1000, "factorial_display": "4.0239 x 10^2567", "digits": 2568, "iter_us": 3.40815, "rec_us": 3.88612, "ratio": 1.140, "trials": 1500},
+    {"n": 2000, "basic_ops": 2000, "factorial_display": "3.3163 x 10^5735", "digits": 5736, "iter_us": 6.75307, "rec_us": 8.58299, "ratio": 1.271, "trials": 1500},
+    {"n": 3000, "basic_ops": 3000, "factorial_display": "4.1494 x 10^9130", "digits": 9131, "iter_us": 10.96190, "rec_us": 12.50057, "ratio": 1.140, "trials": 400},
+    {"n": 5000, "basic_ops": 5000, "factorial_display": "4.2286 x 10^16325", "digits": 16326, "iter_us": 17.27913, "rec_us": 21.25702, "ratio": 1.230, "trials": 400},
+    {"n": 7500, "basic_ops": 7500, "factorial_display": "1.2232 x 10^25808", "digits": 25809, "iter_us": 24.93999, "rec_us": 28.57740, "ratio": 1.146, "trials": 400},
+    {"n": 10000, "basic_ops": 10000, "factorial_display": "2.8463 x 10^35659", "digits": 35660, "iter_us": 33.87212, "rec_us": 39.17894, "ratio": 1.157, "trials": 400}
+  ]
+}

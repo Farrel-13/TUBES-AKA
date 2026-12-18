@@ -1,0 +1,101 @@
+player_id,short_name,long_name,player_positions,overall,mentality_penalties,mentality_composure,age,club_name,nationality_name
+202126,H. Kane,Harry Edward Kane,ST,89,93,92,31,FC Bayern München,England
+216354,A. Kramarić,Andrej Kramarić,"CAM, CM",81,93,82,34,TSG 1899 Hoffenheim,Croatia
+212228,I. Toney,Ivan Benjamin Elijah Toney,ST,81,93,80,29,Al Ahli SFC,England
+208128,H. Çalhanoğlu,Hakan Çalhanoğlu,"CDM, CM",86,92,85,31,Inter,Türkiye
+212198,Bruno Fernandes,Bruno Miguel Borges Fernandes,"CAM, CM",87,91,85,30,Manchester United,Portugal
+20801,Cristiano Ronaldo,Cristiano Ronaldo dos Santos Aveiro,ST,85,91,91,40,Al Nassr,Portugal
+238277,D. Gazdag,Dániel Gazdag,"CAM, ST, CM",74,91,70,29,Columbus Crew,Hungary
+239085,E. Haaland,Erling Braut Håland,ST,90,90,86,24,Manchester City,Norway
+188545,R. Lewandowski,Robert Lewandowski,ST,88,90,87,36,FC Barcelona,Poland
+257534,C. Palmer,Cole Jermaine Palmer,"CAM, RM, ST",87,90,89,23,Chelsea,England
+224179,Borja Iglesias,Borja Iglesias Quintas,ST,80,90,80,32,RC Celta,Spain
+186537,C. Stuani,Cristhian Ricardo Stuani Curbelo,ST,77,90,78,38,Girona FC,Uruguay
+204838,R. Jiménez,Raúl Alonso Jiménez Rodríguez,ST,77,89,76,34,Fulham FC,Mexico
+199110,L. Muriel,Luis Fernando Muriel Fruto,"ST, CAM",76,89,82,34,Orlando City SC,Colombia
+209331,M. Salah,Mohamed Salah Hamed Ghalyمحمد صلاح,"RM, RW",91,88,93,33,Liverpool,Egypt
+255253,Vitinha,Vítor Machado Ferreira,"CM, CDM, CAM",89,88,88,25,Paris Saint-Germain,Portugal
+241651,V. Gyökeres,Viktor Einar Gyökeres,ST,87,88,85,27,Arsenal,Sweden
+211110,P. Dybala,Paulo Bruno Exequiel Dybala,"CAM, ST",86,88,89,31,Roma,Argentina
+192505,R. Lukaku,Romelu Menama Lukaku Bolingoli,ST,84,88,82,32,Napoli,Belgium
+230938,F. Kessié,Franck Yannick Kessié,"CDM, CM, CB",80,88,83,28,Al Ahli SFC,Côte d'Ivoire
+178509,O. Giroud,Olivier Jonathan Giroud,ST,79,88,84,38,Lille OSC,France
+205431,N. Füllkrug,Niclas Füllkrug,ST,79,88,79,32,West Ham United,Germany
+192387,C. Immobile,Ciro Immobile,"ST, CAM",78,88,76,35,Bologna,Italy
+199042,C. Aránguiz,Charles Mariano Aránguiz Sandoval,"CM, CDM",74,88,73,36,Universidad de Chile,Chile
+213613,S. Gustafson,Simon Gustafson,"CM, CDM",72,88,76,30,BK Häcken,Sweden
+246669,B. Saka,Bukayo Saka,"RW, RM",88,87,82,23,Arsenal,England
+230430,Oswaldinato,Marvin Oswaldo Rangel Azevedo,ST,81,87,78,29,Flamengo,Brazil
+196978,C. Wilson,Callum Eddie Graham Wilson,ST,78,87,80,33,West Ham United,England
+233731,A. Isak,Alexander Isak,ST,88,86,88,25,Liverpool,Sweden
+239837,A. Mac Allister,Alexis Mac Allister,"CM, CDM",87,86,86,26,Liverpool,Argentina
+189513,Parejo,Daniel Parejo Muñoz,"CM, CDM",82,86,85,36,Villarreal CF,Spain
+230142,Oyarzabal,Mikel Oyarzabal Ugarte,"ST, LM, LW",82,86,83,28,Real Sociedad,Spain
+243630,J. David,Jonathan Christian David,ST,82,86,81,25,Juventus,Canada
+210935,D. Berardi,Domenico Berardi,"RW, RM",82,86,78,30,Sassuolo,Italy
+188335,A. Budimir,Ante Budimir,ST,82,86,75,33,CA Osasuna,Croatia
+252042,João Pedro,João Pedro Junqueira de Jesus,"ST, CAM",79,86,78,23,Chelsea,Brazil
+138412,J. Milner,James Philip Milner,"CM, RB, CDM",73,86,74,39,Brighton & Hove Albion,England
+194794,A. Yarmolenko,Andriy YarmolenkoЯрмоленко Андрій Миколайович,"RM, ST, LW, RW",73,86,73,35,Dynamo Kyiv,Ukraine
+232293,V. Osimhen,Victor James Osimhen,ST,87,85,80,26,Galatasaray SK,Nigeria
+243014,B. Mbeumo,Bryan Tetsadong Marceau Mbeumo,"RW, RM, ST",85,85,83,25,Manchester United,Cameroon
+192629,Iago Aspas,Iago Aspas Juncal,"RW, ST, RM",83,85,84,37,RC Celta,Spain
+209499,Fabinho,Fábio Henrique Tavares,"CDM, CM",82,85,86,31,Al Ittihad,Brazil
+208333,E. Can,Emre Can,"CB, CDM, CM",82,85,83,31,Borussia Dortmund,Germany
+192123,C. Wood,Christopher Grant Wood,ST,82,85,80,33,Nottingham Forest,New Zealand
+240679,T. Koopmeiners,Teun Koopmeiners,"CAM, CM",81,85,81,27,Juventus,Netherlands
+208093,Gerard Moreno,Gerard Moreno Balagueró,"ST, RW, CAM",81,85,78,33,Villarreal CF,Spain
+231677,M. Rashford,Marcus Rashford,"LM, LW, ST",80,85,76,27,FC Barcelona,England
+226110,N. Pépé,Nicolas Pépé,"RM, ST, RW",80,85,75,30,Villarreal CF,Côte d'Ivoire
+213761,A. Hamdallah,Abderrazak Hamdallahعبد الرزاق حمد الله,"ST, CAM",79,85,77,34,Al Shabab,Morocco
+224196,R. Bensebaini,Ramy Bensebainiرامي بن سبعيني,"LB, CB, LM",79,85,74,30,Borussia Dortmund,Algeria
+241788,M. Taremi,Mehdi Taremiمهدی طارمی,ST,78,85,84,32,Olympiacos FC,Iran
+207439,L. Paredes,Leandro Daniel Paredes,"CM, CDM",78,85,82,31,Boca Juniors,Argentina
+205693,S. Haller,Sébastien Romain Teddy Haller,ST,77,85,84,31,FC Utrecht,Côte d'Ivoire
+195479,J. Tavernier,James Henry Tavernier,"RB, RM",77,85,76,33,Rangers FC,England
+228687,K. Dolberg,Kasper Dolberg Rasmussen,ST,77,85,74,27,Ajax,Denmark
+211061,A. Maxim,Alexandru Iulian Maxim,"CAM, CM, LM",76,85,76,34,Gaziantep FK,Romania
+146562,Santi Cazorla,Santiago Cazorla González,"CAM, CM, LM",75,85,79,40,Real Oviedo,Spain
+212382,P. Onuachu,Paul Ebere Onuachu,ST,74,85,68,31,Trabzonspor,Nigeria
+212226,D. Nistor,Dan Nicolae Nistor,"CAM, CM, ST",72,85,73,37,Universitatea Cluj,Romania
+229336,A. Grgić,Anto Grgić,"CDM, CM",71,85,75,28,FC Lugano,Switzerland
+207641,B. Carrasco,Bryan Paul Carrasco Santos,"RM, RW, ST",71,85,68,34,CD Palestino,Chile
+224293,Rúben Neves,Rúben Diogo da Silva Neves,"CDM, CM",84,84,88,28,Al Hilal,Portugal
+242458,A. Dovbyk,Artem DovbykДовбик Артем Олександрович,ST,83,84,83,28,Roma,Ukraine
+246430,D. Vlahović,Dušan VlahovićДушан Влаховић,ST,82,84,78,25,Juventus,Serbia
+243586,A. El Kaabi,Ayoub El Kaabiأيوب الكعبي,ST,80,84,72,32,Olympiacos FC,Morocco
+205855,M. Livaja,Marko Livaja,"ST, CAM",79,84,85,31,Hajduk Split,Croatia
+236920,J. Kluivert,Justin Dean Kluivert,"CAM, LM, CM",79,84,72,26,AFC Bournemouth,Netherlands
+212814,João Mário,João Mário Naval da Costa Eduardo,"LM, RM, CM, LW",78,84,86,32,AEK Athens,Portugal
+231340,G. Montiel,Gonzalo Ariel Montiel,"RB, RM",78,84,75,28,River Plate,Argentina
+215455,B. Petković,Bruno Petković,ST,76,84,81,30,Kocaelispor,Croatia
+231969,R. Malinovskyi,Ruslan MalinovskyiМаліновський Руслан Володимирович,"CM, CAM, CDM",76,84,74,32,Genoa,Ukraine
+212729,Tozé,António José Pinheiro de Carvalho,"CM, CAM",75,84,75,32,Al Riyadh,Portugal
+239432,A. Grbić,Adrian Grbić,ST,67,84,67,28,FC Luzern,Austria
+215441,S. Guirassy,Serhou Yadaly Guirassy,ST,87,83,88,29,Borussia Dortmund,Guinea
+192985,K. De Bruyne,Kevin De Bruyne,"CM, CAM",87,83,87,34,Napoli,Belgium
+177003,L. Modrić,Luka Modrić,"CM, CAM, CDM",83,83,91,39,AC Milan,Croatia
+236772,D. Szoboszlai,Dominik Szoboszlai,"CAM, CM",83,83,82,24,Liverpool,Hungary
+183898,Á. Di María,Ángel Fabián Di María Hernández,"RW, RM",82,83,84,37,Rosario Central,Argentina
+236461,J. Mateta,Jean-Philippe Mateta,ST,82,83,82,28,Crystal Palace,France
+235790,K. Havertz,Kai Lukas Havertz,"ST, CM, CAM",82,83,78,26,Arsenal,Germany
+232411,C. Nkunku,Christopher Alan Nkunku,"CAM, LM, ST, CM",81,83,78,27,AC Milan,France
+193301,A. Lacazette,Alexandre Lacazette,ST,79,83,81,34,NEOM SC,France
+244728,S. Steijn,Sem Steijn,"CAM, CM",78,83,77,23,Feyenoord,Netherlands
+230440,Fredditinho,Fred Claudinei Tófoli Vilela,ST,78,83,72,33,Palmeiras,Brazil
+213296,N. Bentaleb,Nabil Bentalebنبيل بن طالب,"CDM, CM",77,83,80,30,Lille OSC,Algeria
+230786,Pepelu,José Luis García Vayá,"CM, CDM",77,83,74,26,Valencia CF,Spain
+179813,E. Cavani,Édinson Roberto Cavani Gómez,ST,76,83,81,38,Boca Juniors,Uruguay
+208830,J. Vardy,Jamie Richard Vardy,ST,76,83,78,38,Cremonese,England
+223933,G. Nilsson,Håkan Gustaf Nilsson,ST,75,83,75,28,Club Brugge KV,Sweden
+201841,N. Dussenne,Noë Georges Dussenne,CB,73,83,71,33,Oud-Heverlee Leuven,Belgium
+199247,Álex Fernández,Alejandro Fernández Iglesias,CM,72,83,75,32,Cádiz CF,Spain
+243223,N. Madsen,Nicolas Martin Hautorp Madsen,"CAM, CM, CDM",71,83,67,25,Queens Park Rangers,Denmark
+231747,K. Mbappé,Kylian Mbappé Lottin,"ST, LW, LM",91,82,88,26,Real Madrid,France
+243812,Rodrygo,Rodrygo Silva de Goes,"RW, ST, RM",85,82,85,24,Real Madrid,Brazil
+240950,Pedro Gonçalves,Pedro António Pereira Gonçalves,"CAM, LM, CM",83,82,85,27,Sporting CP,Portugal
+233927,Lucas Paquetá,Lucas Tolentino Coelho de Lima,"CM, LM, CAM",80,82,86,27,West Ham United,Brazil
+225539,D. Solanke,Dominic Ayodele Solanke-Mitchell,ST,80,82,78,27,Tottenham Hotspur,England
+200260,S. Berghuis,Steven Berghuis,"RW, CAM, RM",78,82,79,33,Ajax,Netherlands
+225782,A. Maitland-Niles,Ainsley Cory Maitland-Niles,"RB, RM, RW",77,82,80,27,Olympique Lyonnais,England
+254551,G. Mikautadze,Georges Mikautadzeგიორგი მიქაუტაძე,ST,77,82,78,24,Villarreal CF,Georgia
